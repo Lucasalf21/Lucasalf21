@@ -1,50 +1,36 @@
-# Hello, welcome to my GitHub!
+# Hi, I’m Lucas Alfonsi
 
-## About Me
-Hello! I'm **Lucas Alfonsi**, a first-year **Master's student in Informatics and Computing Engineering** at **FEUP**, where I also completed my **Bachelor's degree**.  
+[LinkedIn](https://www.linkedin.com/in/lucas-alfonsi/)
 
-I'm passionate about **algorithms**, **data science**, and **artificial intelligence**, and I enjoy building efficient, well-structured systems that connect theory with real-world applications.  
-Always eager to learn and explore new technologies!
+I’m a master’s student in Informatics and Computing Engineering at FEUP, where I also completed my bachelor’s degree. I’m interested in applied AI, natural language processing, and algorithm design, especially projects where I can build a system and test how well it works.
 
----
+For my dissertation, I’m studying what AI-generated text can reveal about the instructions that produced it, and how much of that information survives when the text is rewritten.
 
-## Some Projects Developed During My Bachelor's
+## Some of my Master’s Work
 
-| Course | Project | Description |
-|--------|----------|-------------|
-| **AED** *(Algorithms and Data Structures)* | [Timetable Scheduler](https://github.com/Lucasalf21/AED-Timetable_Scheduler) | University classes timetable manager *(Data structures)* |
-| **AED** | [Flight Management System](https://github.com/Lucasalf21/AED-Flight_Management_System) | Airport network and flight manager *(Weighted graphs)* |
-| **LDTS** *(Software Design and Testing Lab)* | [SuperSnake](https://github.com/Lucasalf21/LDTS-SuperSnake) | A twist on the classic Snake game *(Design patterns)* |
-| **DA** *(Algorithm Design)* | [Water Management System](https://github.com/Lucasalf21/DA-Water_Management_System) | Full-scale water distribution network *(Flow graphs)* |
-| **DA** | [TSP](https://github.com/Lucasalf21/DA-TSP) | Travelling Salesman Problem *(Backtracking and heuristics)* |
-| **LCOM** *(Computer Laboratories)* | [Intergalactic Intruders](https://github.com/Lucasalf21/LCOM-Intergalactic_Intruders) | Space Invaders-inspired game *(Device drivers)* |
-| **LTW** *(Web Languages and Technologies)* | [Retro Reel Resale](https://github.com/Lucasalf21/LTW-Retro_Reel_Resale) | Retro music shop *(Web development)* |
-| **PFL** *(Functional and Logical Programming)* | [Crosswind](https://github.com/Lucasalf21/PFL-Prolog_Project) | Implementation of the board game Crosswind *(Logical programming)* |
-| **CGRA** *(Computer Graphics)* | [Helicopter Saving](https://github.com/Lucasalf21/CGRA-Helicopter_Saving_Scene) | Small 3D game built in WebGL *(Computer graphics)* |
-| **IART** *(Artificial Intelligence)* | [Hash Code Streaming Video](https://github.com/Lucasalf21/IART-Hash_Code_Streaming_Video) | Combinatorial optimization problem *(Intelligent agents)* |
+| Project | What it does |
+| --- | --- |
+| [Central Bank Statement Classification](https://github.com/Lucasalf21/PLN-text_classification) | Compares classical NLP models on 25,000 sentences to predict monetary policy stance, forward-looking language, and certainty. |
+| [ClinicalSearch](https://github.com/Lucasalf21/PRI-disease_search) | Searches 3,771 disease reference articles using MiniLM embeddings and Solr, with a FastAPI backend and React interface. |
+| [Lunar Lander PPO](https://github.com/Lucasalf21/ASMA-lunar_lander_PPO) | Trains a reinforcement learning agent to land on a moving target with limited fuel. Includes a runnable checkpoint and an evaluation against a random policy. |
+| [Distributed Shopping List](https://github.com/Lucasalf21/SDLE-distributed_shopping_list) | Uses CRDTs to merge offline edits and consistent hashing to distribute replicas across cloud nodes. Built in Go with ZeroMQ. |
+| [Hardware Procurement Optimization](https://github.com/Lucasalf21/OTIM-optimization_project) | Uses mixed-integer programming to explore trade-offs between purchasing costs, warehouse capacity, and reliance on individual suppliers. |
 
----
+## Some of my Bachelor’s Work
+
+| Project | What it does |
+| --- | --- |
+| [Streaming Video Cache Optimisation](https://github.com/Lucasalf21/IART-Hash_Code_Streaming_Video) | Compares six algorithms for placing videos in caches to reduce request latency, with a step-by-step visualisation for small datasets. |
+| [Water Management System](https://github.com/Lucasalf21/DA-Water_Management_System) | Uses maximum flow to estimate water delivery, detect shortfalls, and simulate network outages. |
+| [Multi-Room Chat Application](https://github.com/Lucasalf21/CPD-Multi_Room_Chat_Application) | A Java chat server that uses virtual threads to handle concurrent clients, supports reconnecting with session tokens, and offers optional AI rooms powered by Ollama. |
+| [Flight Management System](https://github.com/Lucasalf21/AED-Flight_Management_System) | Models flights as a directed graph to find routes with the fewest stops, apply airline filters, and identify airports critical to network connectivity. |
 
 ## Tech Stack
 
-**Programming Languages:**  
-C++ · C · Java · Python · JavaScript · Haskell · SQL  
-
-**Frameworks & Libraries:**  
-Node.js · Laravel · Scikit-learn · Pandas · NumPy  
-
-**Front-End:**  
-HTML5 · CSS · JavaScript  
-
-**Back-End & Databases:**  
-PostgreSQL · MySQL  
-
-**Tools & Environments:**  
-Git · Bash · Linux  
-
-**Other Skills:**  
-Algorithm Design · Data Analysis · Machine Learning · Software Architecture
-
+- **Languages** · Python, C++, C, Java, Go, JavaScript, TypeScript, SQL
+- **AI and data** · scikit-learn, spaCy, Sentence Transformers, PyTorch, Stable-Baselines3, pandas, NumPy
+- **Web, search, and data stores** · React, FastAPI, Apache Solr, PostgreSQL, SQLite
+- **Tools and environments** · Git, Docker, Linux, Bash, Jupyter
 
 ---
 
