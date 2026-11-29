@@ -1,7 +1,5 @@
 # Hi, I’m Lucas Alfonsi
 
-[LinkedIn](https://www.linkedin.com/in/lucas-alfonsi/)
-
 I’m a master’s student in Informatics and Computing Engineering at FEUP, where I also completed my bachelor’s degree. I’m interested in applied AI, natural language processing, and algorithm design, especially projects where I can build a system and test how well it works.
 
 For my dissertation, I’m studying what AI-generated text can reveal about the instructions that produced it, and how much of that information survives when the text is rewritten.
