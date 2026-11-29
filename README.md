@@ -29,8 +29,3 @@ For my dissertation, I’m studying what AI-generated text can reveal about the 
 - **AI and data** · scikit-learn, spaCy, Sentence Transformers, PyTorch, Stable-Baselines3, pandas, NumPy
 - **Web, search, and data stores** · React, FastAPI, Apache Solr, PostgreSQL, SQLite
 - **Tools and environments** · Git, Docker, Linux, Bash, Jupyter
-
----
-
-## My Top Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Lucasalf21&theme=tokyonight&exclude_repo=DA-TSP,LCOM-Intergalactic_Intruders&include_all_commits=true)
