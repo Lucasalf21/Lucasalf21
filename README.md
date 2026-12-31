@@ -11,7 +11,7 @@ My master's dissertation explores prompt reconstruction from LLM outputs, invest
 | Project | Description |
 | --- | --- |
 | [PataSegura](https://github.com/Lucasalf21/PataSegura) | AI-assisted pet healthcare application developed for Deloitte as an academic team project. |
-| [Central Bank Statement Classification](https://github.com/Lucasalf21/PLN-transformer-classification) ([Classical ML](https://github.com/Lucasalf21/PLN-text_classification) · [Colab](https://colab.research.google.com/github/Lucasalf21/PLN-transformer-classification/blob/main/project2.ipynb)) | Central bank NLP classification using classical ML, BERT, FinBERT and LoRA fine-tuning, with model evaluation on three tasks. |
+| Central Bank Statement Classification ([Classical ML](https://github.com/Lucasalf21/PLN-text_classification) · [Transformers](https://github.com/Lucasalf21/PLN-transformer-classification)) | Central bank NLP classification using classical ML, BERT, FinBERT and LoRA fine-tuning, with model evaluation on three tasks. |
 | [Agentic Tunnel Controller](https://github.com/Lucasalf21/TACS-Agentic_Tunnel_Controller) | Specification-driven development with AI coding agents, concurrent state machines, and trace-based testing. |
 | [ClinicalSearch](https://github.com/Lucasalf21/PRI-disease_search) | Biomedical information retrieval using Solr, MiniLM embeddings, hybrid reranking, and FastAPI. |
 | [STCP Telemetry Dataset](https://github.com/Lucasalf21/Seminars-STCP_telemetry_dataset) | Processing and analysis of 3.17 million GPS observations using FIWARE, GTFS, and DuckDB. |
