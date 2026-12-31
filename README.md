@@ -1,31 +1,36 @@
-# Hi, I’m Lucas Alfonsi
+# Hi, I'm Lucas Alfonsi
 
-I’m a master’s student in Informatics and Computing Engineering at FEUP, where I also completed my bachelor’s degree. I’m interested in applied AI, natural language processing, and algorithm design, especially projects where I can build a system and test how well it works.
+I'm a final-year Master's student in Informatics and Computing Engineering at FEUP, focused on AI Engineering, natural language processing, and building AI-powered applications.
 
-For my dissertation, I’m studying what AI-generated text can reveal about the instructions that produced it, and how much of that information survives when the text is rewritten.
+I'm particularly interested in LLM-based systems, model evaluation, and agent-assisted software development.
 
-## Some of my Master’s Work
+My master's dissertation explores prompt reconstruction from LLM outputs, investigating how much information about the original instructions can be recovered after the generated text has been transformed.
 
-| Project | What it does |
+## Selected Master's Projects
+
+| Project | Description |
 | --- | --- |
-| [Central Bank Statement Classification](https://github.com/Lucasalf21/PLN-text_classification) | Compares classical NLP models on 25,000 sentences to predict monetary policy stance, forward-looking language, and certainty. |
-| [ClinicalSearch](https://github.com/Lucasalf21/PRI-disease_search) | Searches 3,771 disease reference articles using MiniLM embeddings and Solr, with a FastAPI backend and React interface. |
-| [Lunar Lander PPO](https://github.com/Lucasalf21/ASMA-lunar_lander_PPO) | Trains a reinforcement learning agent to land on a moving target with limited fuel. Includes a runnable checkpoint and an evaluation against a random policy. |
-| [Distributed Shopping List](https://github.com/Lucasalf21/SDLE-distributed_shopping_list) | Uses CRDTs to merge offline edits and consistent hashing to distribute replicas across cloud nodes. Built in Go with ZeroMQ. |
-| [Hardware Procurement Optimization](https://github.com/Lucasalf21/OTIM-optimization_project) | Uses mixed-integer programming to explore trade-offs between purchasing costs, warehouse capacity, and reliance on individual suppliers. |
+| [PataSegura](https://github.com/Lucasalf21/PataSegura) | AI-assisted pet healthcare application developed for Deloitte as an academic team project. |
+| [Central Bank Statement Classification](https://github.com/Lucasalf21/PLN-text_classification) | NLP classification and evaluation of central bank communications. |
+| [Agentic Tunnel Controller](https://github.com/Lucasalf21/TACS-Agentic_Tunnel_Controller) | Specification-driven development with AI coding agents, concurrent state machines, and trace-based testing. |
+| [ClinicalSearch](https://github.com/Lucasalf21/PRI-disease_search) | Biomedical information retrieval using Solr, MiniLM embeddings, hybrid reranking, and FastAPI. |
+| [STCP Telemetry Dataset](https://github.com/Lucasalf21/Seminars-STCP_telemetry_dataset) | Processing and analysis of 3.17 million GPS observations using FIWARE, GTFS, and DuckDB. |
 
-## Some of my Bachelor’s Work
+## Selected Bachelor's Projects
 
-| Project | What it does |
+| Project | Description |
 | --- | --- |
-| [Streaming Video Cache Optimisation](https://github.com/Lucasalf21/IART-Hash_Code_Streaming_Video) | Compares six algorithms for placing videos in caches to reduce request latency, with a step-by-step visualisation for small datasets. |
-| [Water Management System](https://github.com/Lucasalf21/DA-Water_Management_System) | Uses maximum flow to estimate water delivery, detect shortfalls, and simulate network outages. |
-| [Multi-Room Chat Application](https://github.com/Lucasalf21/CPD-Multi_Room_Chat_Application) | A Java chat server that uses virtual threads to handle concurrent clients, supports reconnecting with session tokens, and offers optional AI rooms powered by Ollama. |
-| [Flight Management System](https://github.com/Lucasalf21/AED-Flight_Management_System) | Models flights as a directed graph to find routes with the fewest stops, apply airline filters, and identify airports critical to network connectivity. |
+| [Multi-Room Chat Application](https://github.com/Lucasalf21/CPD-Multi_Room_Chat_Application) | Concurrent Java chat server with virtual threads and Ollama-powered AI rooms. |
+| [Streaming Video Cache Optimisation](https://github.com/Lucasalf21/IART-Hash_Code_Streaming_Video) | Comparison of six optimization algorithms for video cache placement. |
+| [Water Management System](https://github.com/Lucasalf21/DA-Water_Management_System) | Maximum-flow algorithms for water distribution and network resilience analysis. |
 
 ## Tech Stack
 
-- **Languages** · Python, C++, C, Java, Go, JavaScript, TypeScript, SQL
-- **AI and data** · scikit-learn, spaCy, Sentence Transformers, PyTorch, Stable-Baselines3, pandas, NumPy
-- **Web, search, and data stores** · React, FastAPI, Apache Solr, PostgreSQL, SQLite
-- **Tools and environments** · Git, Docker, Linux, Bash, Jupyter
+- **Languages:** Python, Java, C/C++, Go, TypeScript, SQL
+- **AI & ML:** PyTorch, Hugging Face Transformers, scikit-learn, Sentence Transformers, spaCy, Stable-Baselines3
+- **Backend & Data:** FastAPI, Apache Solr, DuckDB, PostgreSQL, React
+- **Development:** Git, Docker, Linux, GitHub Actions, Jupyter
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/lucas-alfonsi/)
